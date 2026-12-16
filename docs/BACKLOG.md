@@ -17,6 +17,13 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 - [ ] **Ceiling heights and slopes** — mark sloped ceilings, knee walls and low spots under the roof so furniture placement accounts for them. **M**
 - [ ] **Floor and paint colours per room** — pick a flooring look and wall colour; shows on the plan and in exports. **M**
 
+## Layouts and versions
+
+- [ ] **Layout differences** — automatic list of what changed between two tabs: walls added, removed or moved, and pieces added, removed or moved. Ignores small nudges (a wall or piece shifted only a few inches) so only real changes show. **M**
+- [ ] **Before/after slider** — drag a divider across the plan to compare two layouts. **M**
+- [ ] **Shell templates** — save an empty layout (walls, doors, windows and openings only, no furniture) and start new layouts from it. **S**
+- [ ] **Snapshots** — save dated versions of a layout and go back to any of them. **M**
+
 ## Wiring and HVAC
 
 - [ ] **Circuit tags** — group outlets and runs by breaker circuit and colour them. **M**
@@ -32,6 +39,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 - [ ] **Reorder and duplicate layout tabs.** **S**
 - [ ] **Undo for layer changes** (show/hide, rename, colour). **S**
 - [ ] **Clearance warnings** — show when a door swing or walkway is blocked by furniture. **M**
+- [ ] **Find on plan** — type a word (e.g. "outlet") and every matching piece, run or room lights up. **S**
 
 ## Library
 
@@ -39,6 +47,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 - [ ] **Item heights** — store a height for every piece (needed for 3D and elevations). **M**
 - [ ] **Share custom pieces** — export and import just your sketched pieces. **S**
 - [ ] **Cat tree** — library piece (a few sizes: small tower, tall multi-level, corner). **S**
+- [ ] **Pet pieces** — litter box, feeding station, wall-mounted cat shelves and a cat bridge. **S**
 
 ## Notes and planning
 
