@@ -29,6 +29,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 - [ ] **Run lengths and shopping list** — total length per wire, tube and duct type, plus counts of outlets, boxes and fittings, exported as a list. **M**
 - [ ] **Circuit tags** — group outlets and runs by breaker circuit and colour them. **M**
 - [ ] **Connection points** — runs that stay attached to an outlet or fan when it's moved. **M**
+- [ ] **Quick snap wires** — pick a start and an end (e.g. two outlets) and the run draws itself. Options: *shortest path* (straight line, through walls) or *follow walls* (routes along walls and through doorways, with right-angle bends). **M**
 
 ## Editing
 
@@ -45,6 +46,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 - [ ] **Long thin aquarium** preset (about 3′ × 8–10″) for the planted tank, with a stand. **S**
 - [ ] **Item heights** — store a height for every piece (needed for 3D and elevations). **M**
 - [ ] **Share custom pieces** — export and import just your sketched pieces. **S**
+- [ ] **Cat tree** — library piece (a few sizes: small tower, tall multi-level, corner). **S**
 
 ## Notes and planning
 
