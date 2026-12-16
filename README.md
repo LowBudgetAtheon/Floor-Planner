@@ -11,4 +11,4 @@ ticked, then **More → Import plan** on the other side.
 
 **Install:** open the latest [Release](../../releases/latest) on your phone and tap the `.apk`.
 
-See [docs/SETUP.md](docs/SETUP.md) for how the build works.
+See [docs/SETUP.md](docs/SETUP.md) for how the build works, and [docs/BACKLOG.md](docs/BACKLOG.md) for planned features.
