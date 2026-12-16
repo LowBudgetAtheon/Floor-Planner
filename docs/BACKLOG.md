@@ -59,7 +59,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 
 ## Phone app
 
-- [ ] **Full-screen plan mode** — hide the top bar and panels while arranging. **S**
+- [ ] **Full-screen plan mode** — hides the top bar. The plan fills the top 75% of the screen; the bottom 25% is a panel that switches between the library and the selected piece's tools (toggle between them). **M**
 - [ ] **Long-press menu on a piece** — rotate, duplicate, delete, layer. **S**
 - [ ] **Compare layouts side by side** — two tabs next to each other, or swipe between them. **M**
 - [ ] **Automatic backup reminder** — prompt to export a JSON backup every so often. **S**
