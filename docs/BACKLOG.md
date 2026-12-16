@@ -40,6 +40,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 - [ ] **Undo for layer changes** (show/hide, rename, colour). **S**
 - [ ] **Clearance warnings** — show when a door swing or walkway is blocked by furniture. **M**
 - [ ] **Find on plan** — type a word (e.g. "outlet") and every matching piece, run or room lights up. **S**
+- [ ] **Collapsible library** — fold the library panel away (and optionally fold it automatically when a piece is selected) so the selected piece's tools (rotate, flip, size, layer, delete) are right there, especially on the phone. **S**
 
 ## Library
 
