@@ -19,6 +19,7 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 
 ## Layouts and versions
 
+- [ ] **Floors** — the app opens to a choice of **Main Floor**, **2nd Floor** or **Basement**. Each floor has its own base layout (the traced walls, doors, windows and openings) and its own layout tabs. "Reset this layout" and "Fresh layout" go back to that floor's base. A traced floor plan file from Claude is imported as a floor's base layout. The traced-image underlay option is removed (not needed once a floor is modelled). **L**
 - [ ] **Layout differences** — automatic list of what changed between two tabs: walls added, removed or moved, and pieces added, removed or moved. Ignores small nudges (a wall or piece shifted only a few inches) so only real changes show. **M**
 - [ ] **Before/after slider** — drag a divider across the plan to compare two layouts. **M**
 - [ ] **Shell templates** — save an empty layout (walls, doors, windows and openings only, no furniture) and start new layouts from it. **S**
