@@ -28,8 +28,10 @@ allow installs from the browser.
 
 - Plans, layout tabs, layers, notes and your own pieces are kept in the app's storage on
   the phone; room photos are kept in the app's photo store. The app has no internet permission.
-- A fresh install starts from the traced floor plan with a few sample pieces. Bring your own
-  plan in with **More → Import plan** (a JSON file exported from the planner).
+- A fresh install opens to a choice of floor. Main Floor and 2nd Floor start from their traced
+  base layouts; Basement starts empty until its base is imported with **More → Import base
+  layout**. Bring your plans in with **More → Import plan** (a JSON file exported from the
+  planner). An older single-floor export goes into the 2nd Floor.
 
 ## Exports in the app
 
