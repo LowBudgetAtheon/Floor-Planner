@@ -7,7 +7,9 @@ Sizes: **S** = small tweak · **M** = a feature · **L** = a big project
 
 ## Up next
 
-- [ ] _(empty — add new ideas here)_
+- [ ] **Fix 3D flicker** — pieces and walls pop in and out of view while turning the 3D view, because pieces are drawn in the wrong order. Switch to proper depth handling (WebGL with a depth buffer) so nearer things always cover farther ones. **M**
+- [ ] **Detailed 3D models** — real shapes instead of plain boxes: beds with mattress, pillows and headboard; sofas and chairs with seat, back and arms; tables and desks with legs; shelves with shelf boards; doors, windows with frames and sills, stair treads. Custom sketched pieces built up from their shapes. **L**
+- [ ] **Fix overlapping buttons on the plan** — on a phone, the "Select area" and "Library ›" buttons sit on top of the layout tabs. Move them below the tabs or into the toolbar. **S**
 
 ## Shipped
 
